@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+ 
+<div class="flex items-center justify-center min-h-screen bg-slate-100">
+  <div class="bg-[#111827] p-8 rounded-3xl shadow-2xl w-96">
+    <h1 class="text-white text-3xl font-bold text-center mb-6">Calculator</h1> 
+
+    <div class="flex flex-col gap-3 mb-6">
+      <input id="num1" type="number" placeholder="Enter number" 
+             class="w-full p-3 rounded bg-white text-black outline-none text-lg">
+      <input id="num2" type="number" placeholder="Enter number" 
+             class="w-full p-3 rounded bg-white text-black outline-none text-lg">
+    </div>
+
+    <div class="bg-[#1f2937] border border-gray-700 p-6 rounded-xl mb-6 text-center">
+      <p class="text-gray-400 mb-1">Result:</p>
+      <div id="result" class="text-4xl font-bold text-green-500">0</div>
+    </div>
+
+    <div class="grid grid-cols-4 gap-4 mb-6">
+      <button onclick="calculate('+')" class="bg-[#f97316] hover:bg-orange-600 text-white text-2xl font-bold py-4 rounded-xl transition active:scale-95">+</button>
+      <button onclick="calculate('-')" class="bg-[#f97316] hover:bg-orange-600 text-white text-2xl font-bold py-4 rounded-xl transition active:scale-95">-</button> 
+      <button onclick="calculate('*')" class="bg-[#f97316] hover:bg-orange-600 text-white text-2xl font-bold py-4 rounded-xl transition active:scale-95">x</button>
+      <button onclick="calculate('/')" class="bg-[#f97316] hover:bg-orange-600 text-white text-2xl font-bold py-4 rounded-xl transition active:scale-95">÷</button> 
+    </div>
+
+    <button onclick="clearAll()" class="w-full bg-[#ef4444] hover:bg-red-600 text-white text-xl font-bold py-4 rounded-xl transition active:scale-95">
+      Clear
+    </button>
+  </div>
+</div>
+</div>
+  <script src="calculator.js"></script>
+</body>
+</html>
